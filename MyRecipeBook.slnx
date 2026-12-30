@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/MyRecipeBook/" />
+  <Folder Name="/MyRecipeBook/src/" />
+  <!-- <Project Path="MyRecipeBook/MyRecipeBook.csproj" /> -->
+  <Folder Name="/MyRecipeBook/src/Backend/">
+    <Project Path="MyRecipeBook/src/Backend/MyRecipeBook.Application/MyRecipeBook.Application.csproj" />
+    <Project Path="MyRecipeBook/src/Backend/MyRecipeBook.Domain/MyRecipeBook.Domain.csproj" />
+    <Project Path="MyRecipeBook/src/Backend/MyRecipeBook.Infrastructure/MyRecipeBook.Infrastructure.csproj" />
+    <Project Path="MyRecipeBook/src/Backend/MyRecipeBook.Api/MyRecipeBook.Api.csproj" />
+  </Folder>
+  <Folder Name="/MyRecipeBook/src/Shared/">
+    <Project Path="MyRecipeBook/src/Shared/MyRecipeBook.Communication/MyRecipeBook.Communication.csproj" />
+    <Project Path="MyRecipeBook/src/Shared/MyRecipeBook.Exception/MyRecipeBook.Exception.csproj" />
+  </Folder>
+</Solution>
